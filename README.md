@@ -2,7 +2,18 @@
 
 A clean, object-oriented dice rolling game in Python. Designed to be simple, robust, and highly extensible.
 
+## Screenshots
+
+| Game Lobby | Player Setup |
+|---|---|
+| ![Lobby](assets/lobby.png) | ![Player Setup](assets/setup.png) |
+
+| Gameplay | Events & Popups |
+|---|---|
+| ![Gameplay](assets/gameplay.png) | ![Lucky Star Event](assets/event.png) |
+
 ## Structure
+
 
 - **[die.py](file:///c:/Users/asus/Documents/DiceDuckLuck/src/die.py)**: The base `Die` class that handles the core initialization, property definitions, and uniform random rolling logic.
 - **[custom_dice.py](file:///c:/Users/asus/Documents/DiceDuckLuck/src/custom_dice.py)**: Demonstrates extensibility by implementing:
